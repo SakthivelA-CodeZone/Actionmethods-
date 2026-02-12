@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width"/>
+    <title>home</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div>
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3" href="javascript:void(0)">IPlanet</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mynavbar">
+                    <ul class="navbar-nav me-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Index" asp-controller="Home" >store</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="About" asp-controller="Home">ipad</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">iphone</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">iwatch</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Tv</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Apple Music</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Edit" asp-controller="Home">Add products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">
+                                iCloud.com
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" asp-action="Contact" asp-controller="New">Apple and Business</a>
+                        </li>
+                        
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="text" placeholder="Search">
+                        <button class="btn btn-primary" type="button">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>  
+        </div>
+    
+ 
+    <header class=" text-white text-center py-5">
+
+        <div id="demo" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://i.pinimg.com/736x/8e/f7/26/8ef726ffe903afa19aa545e23f3b9c72.jpg" class="d-block w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="~/Img/WhatsApp Image 2026-02-03 at 10.51.45 PM.jpeg" class="d-block w-100" alt="">
+                </div>
+                <div class="carousel-item">
+                    <img src="~/Img/WhatsApp Image 2026-02-07 at 9.30.04 PM.jpeg" class="d-block w-100" alt="">
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+
+    </header>
+        
+    
+    
+    <div>
+        
+        @RenderBody()
+    </div>
+    <footer class="bg-secondary text-white text-center py-5">
+        <h3 >Copyright © 2026 Apple Inc. </h3>
+        <p>All rights reserved.Privacy Policy Terms of Use Sales Policy Legal Site Map</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

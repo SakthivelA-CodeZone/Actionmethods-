@@ -1,0 +1,18 @@
+﻿@* 
+
+<h1 style="font-size:30px;text-align:center">This is About page</h1>
+<h3 style="font-size:30px;text-align:center">@TempData["Name"]</h3>
+<h3 style="font-size:30px;text-align:center">@TempData["Description"]</h3> *@
+
+
+
+<!--hello-->
+@model (Tradeapp.Model.Class1, Tradeapp.Model.Seller)
+
+
+<h1>Product details</h1>
+<h1>@Model.Item1.Name </h1>
+<h1>@Model.Item1.Price </h1>
+<h1>Seller details</h1>
+<h1>@Model.Item2.Sellerid </h1>
+<h1>@Model.Item2.SellerAddress </h1>

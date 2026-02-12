@@ -1,0 +1,282 @@
+﻿@{
+    TempData.Keep();
+}
+
+
+    
+
+@model IEnumerable<Tradeapp.Model.Class1>
+@* @model Tradeapp.Model.Class1 *@
+
+      @*   @{
+             List<Tradeapp.Model.Class1> products = new List<Tradeapp.Model.Class1>();
+
+             products = ViewBag.ContentList;
+
+
+         } *@
+
+
+ @foreach (Tradeapp.Model.Class1 item in Model)  
+            {
+        <div class="container my-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card product-card ">
+                        <img src="https://www.apple.com/assets-www/en_WW/mac/01_product_tile/large/mba_13_15_79c9165d6_2x.jpg" class="card-img-top">
+                        <div class="card-body text-center">
+                            <h1>MacBook Air 13</h1>
+                            
+                            <h5>@TempData["Description"]</h5>
+
+
+                       
+                            <p>From ₹99900.00</p>
+                        <a  class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                   
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card product-card ">
+                    <img src="~/Img/@item.imgpath" class="card-img-top" />
+                        <div class="card-body text-center">
+                            <h1>@item.Name</h1>
+                            <h1>@item.Price</h1>
+                        
+
+                        @*     <h1> Seller Id: @item.seller.Sellerid</h1>
+                        <h1> Seller Address:@item.seller.SellerAddress</h1> *@
+                        <h5>@TempData["Description"]</h5>
+                            <p>From ₹119900.00</p>
+                        <a asp-controller="Home" asp-action="Details" asp-route-id="@item.PId" class="btn btn-primary">Buy Now</a><hr>
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card product-card ">
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=532&hei=582&fmt=png-alpha&.v=YVo4RFdhVU5yOEtndnBqTVBDZytYQUhqc0NvK2RZTVd5TWVhUDFuQlo0MlVSVEd3WGxyWkRkbCttOFdLT3Y0VUdXQ1pIVUZFeHUrOEx0QnlPY1lrdWc" class="card-img-top">
+
+                        <div class="card-body text-center">
+                            <h1>Apple Pencil Pro</h1>
+                        <h5>@TempData["Description"]</h5>
+                            <p>MRP ₹11900.00</p>
+                            <a href="#" class="btn btn-primary">Buy Now</a><hr>
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                        </div>
+                    </div>
+                </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src=" https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-50-whyswitch-202409_GEO_IN?wid=960&hei=1000&fmt=p-jpg&qlt=95&.v=a0VZRGwzbFU2ZnBxaDF6UFlUaExVSGtSbVBvSnlldlBwbnVZbXBiMDdGNGw0SlpyZGY2R3lHL05yeVBDWGw1WXN2Mmx4a3VvSnUzaFUvSVlVRUJkbEw4eEV0QUt4a2RjTmx2NExSTXNTdyt5elp5ZHFvZWZkMk1kSW9CRzRIT24" class="card-img-top" />
+                                <div class="card-body text-center">
+                                    <h1>Iphone 11 mini</h1>
+                        <h5>@TempData["Description"]</h5>
+                        <p>MRP ₹11900.00</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr>
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-50-airpods-engraving-202509?wid=960&hei=1000&fmt=p-jpg&qlt=95&.v=bW5DbTUrY1FQY3hLZkh5RWNmZW14MDVyMkkyd2NJSkdmVzg4NHNHdzQvTlBQT0VSVFdid3hIdDNVY3dWY2VkRXU2S1NDY0Mybzd2UUxDKzhkSmN0dE5LQzdVZ2V3VnpqcXFKTGxlK1dFUXpvaGRQZE9SZXhHVTgyb0RZaE1TTUQ" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    @* <h1>@item.seller.SellerAddress</h1>
+                                    <p>@item.seller.Sellerid</p> *@
+                        <h1>AirPods Max</h1>
+                        <h5>@TempData["Description"]</h5>
+                        <p>MRP ₹220000.00</p>
+
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr>
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src=" https://www.apple.com/v/watch/bt/images/overview/select/product_s11__c23ym6fc09me_large_2x.png" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    <h1>Apple Watch Series 11</h1>
+                        <h5>@TempData["Description"]</h5>
+                                    <p>From ₹46900.00</p>
+
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MFFH4_FV401?wid=532&hei=582&fmt=png-alpha&.v=OGN2djFBRUQyczRmK0ZFaEg3QXBnU1AyQkRuTmdJem9TZ0dDa0s1WkZVbGc1WnVrTk9XRnAweVJaZ3RqTnArVjVQT28rZzZZLyt6dzhRMWQxNkhlTEE" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                        <h1>Alpine Watch Band for Apple Watch 8/9 41mm - Black</h1>
+                        <h5>@TempData["Description"]</h5>
+                        <p>From ₹20000.00</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                    <img src="https://iplanet.one/cdn/shop/files/iphone-16-pro-max-silicone-case-with-magsafe-ultramarine_MYYY3_f026dbbf-da27-4f4b-ba7d-436976443801_360x.png?v=1727251653" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                        <h1>iPhone 16 Pro Max Silicone Case with MagSafe</h1>
+                        <h5>@TempData["Description"]</h5>
+                        <p> From ₹ 4,900</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=532&hei=582&fmt=png-alpha&.v=cmp4MmZ6OWxOeHNNTXh4SzlBNUpEb1RucE9zZTI5eEREaWZpY29lSld3eG5ybFVoUG5ONDlkK2JkbHErdVFSNVM0TjRWdzF2UjRGVEY0c3dBQVZ6VFk1ZmVZeDNxQ3ljaDhwR2JKTTZHaDg" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    
+                        <h1>AirPods Pro 3</h1>
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹199900.00</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+            <div class="col-md-4">
+                <div class="card product-card ">
+                    <img src="https://iplanet.one/cdn/shop/files/AirTag_PDP_Image_Position-1__WWEN_360x.png?v=1691163580" class="card-img-top" />
+                    
+                    <div class="card-body text-center">
+
+                        <h1>AirTag</h1>
+                        
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹11,999.00</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://iplanet.one/cdn/shop/files/r1588_PDP_Image_Avail_Position-1__en-IN_73f8cd0d-e732-4fe3-b948-39bdf5c5cf3f_360x.jpg?v=1691163639v" class="card-img-top" />
+
+                                <div class="card-body text-center">
+
+                        <h1>2022 Apple TV 4K (3rd generation)</h1>
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹ 14,900.00</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                                </div>
+                            </div>
+                        </div>
+            <div class="col-md-4">
+                <div class="card product-card ">
+                    <img src="https://iplanet.one/cdn/shop/files/smart-folio-for-ipad-air-13-inch-m2-light-violet_MWKD3_01a89c8c-b6b6-4016-b48a-094ec80bdf0c_360x.jpg?v=1716468578" class="card-img-top" />
+
+                    <div class="card-body text-center">
+
+                        <h1>Smart Folio for iPad Air 13-inch</h1>
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹10,900.00</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card product-card ">
+                    <img src="https://iplanet.one/cdn/shop/files/Mac_mini_with_M4_Silver_PDP_Image_Position_1__en-US.png?v=1730699599&width=550" class="card-img-top" />
+
+                    <div class="card-body text-center">
+
+                        <h1> Mac mini</h1>
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹58,103</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card product-card ">
+                    <img src="https://iplanet.one/cdn/shop/files/MQKJ3_360x.jpg?v=1691152268" class="card-img-top" />
+
+                    <div class="card-body text-center">
+
+                        <h1>USB-C Woven Charge Cable (1m)</h1>
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹ 1,900</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card product-card ">
+                    <img src="https://iplanet.one/cdn/shop/files/MK2E3_AV1_360x.jpg?v=1733394760" class="card-img-top" />
+
+                    <div class="card-body text-center">
+
+                        <h1>Magic Mouse</h1>
+                        <h5>@TempData["Description"]</h5>
+
+
+
+                        <p>From ₹ 7,500</p>
+                        <a href="#" class="btn btn-primary">Buy Now</a><hr />
+                        <a asp-controller="Home" asp-action="Forms" class="btn btn-danger">Add to carts</a>
+                    </div>
+                </div>
+            </div>
+                    </div>
+
+
+        </div>
+
+ 
+
+
+
+
+
+ 
+
+        
+}
